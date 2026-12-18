@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **chy080203@gmail.com**
 
-- 🌐 My website **[honychen-site.hony.workers.dev](https://honychen-site.hony.workers.dev)**
+- 🌐 My website **[中文](https://honychen-site.hony.workers.dev)** ｜ **[English](https://honychen-site.hony.workers.dev/en)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
